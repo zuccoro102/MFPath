@@ -17,7 +17,7 @@
             </header>
             <div class="content">
                 <div class="row">
-                    <div class="col-sm-5">
+                    <div class="col-sm-6">
                         <section class="information">
                             <h1>目次</h1>
                             <br>
@@ -37,8 +37,8 @@
                             </ul>
                         </section>
                     </div>
-                    <div class="col-sm-7 align-center">
-                        <img src="imgs/Whole_system_photo.jpg" alt="whole_sytem" width="65%">
+                    <div class="col-sm-6 align-center">
+                        <img src="imgs/Whole_system_photo.jpg" alt="whole_sytem" width="80%">
                         <p>実験装置全景</p>
                     </div>
                 </div>
@@ -833,16 +833,62 @@
                             <ul>
                                 <li>熱伝達率<math><mi>α</mi></math>は、測定した<math><msub><mi>T</mi><mi>R</mi></msub><mo>+</mo></math>Δ<math><mi>T</mi></math>と<math><msub><mi>P</mi><mi>w</mi></msub></math>を使って式(4)から求めるが、式(8)のモデル式では、<math><mi>A</mi></math>、<math><mi>B</mi></math>、<math><msub><mi>p</mi><mn>0</mn></msub></math>、および<math><msub><mi>P</mi><mi>w</mi></msub></math>(フィラメントパワー)の4つのパラメータの大きさの組み合わせにより、αがうまくフィッティングできても<math><msub><mi>p</mi><mn>0</mn></msub></math>が一意には決まらないという問題がある。</li>
                                 <li>例えば、右図のように、圧力に対して同じ形を持つ温度変化であっても(左側)、その逆数で計算される<math><mi>α</mi></math>は、パラメータ<math><mi>A</mi></math>、<math><mi>B</mi></math>、<math><msub><mi>P</mi><mi>w</mi></msub></math>の値によって異なる<math><msub><mi>p</mi><mn>0</mn></msub></math>を与える(右側)。したがって、<math><mi>A</mi></math>または<math><mi>B</mi></math>を決める必要がある。</li>
-                                <li>パラメータ<math><mi>A</mi></math>の値は不明なので、ここでは、"合理的な仮定"として、粘性流領域の熱伝達率(<math><mi>B</mi></math>)が理論値(式(6)の計算値)<math><msub><mi>α</mi><mi>v</mi></msub></math>に近いとしてフィッティングし、<math><mi>A</mi></math>、<math><msub><mi>P</mi><mn>0</mn></msub></math>を求める。</li>
-                                <li>実際には、接触抵抗(つまり<math><msub><mi>R</mi><mi>w</mi></msub></math>)を実測値近くで微調し、入力パワー<math><msub><mi>P</mi><mi>w</mi></msub></math>を変えてフィッティングを行い、<math><mi>B</mi></math>の値を理論値(式(6)の<math><msub><mi>α</mi><mi>v</mi></msub></math>)に近づけ、その時の<math><mi>A</mi></math>、<math><msub><mi>p</mi><mn>0</mn></msub></math>を記録する。</li>
-                                <li>ただ、この"合理的な仮定"については今後検討の余地がある。</li>
                             </ul>
                         </div>
                         <div class="col-sm-6 align-center">
                             <img src="imgs/fitting_issue_t.png" alt="fitting_issue" width="95%">
-                            <p>フィッティングの問題点</p>
+                            <p>フィッティングの問題点の例</p>
                         </div>
+                        <ul>
+                            <li>パラメータ<math><mi>A</mi></math>の値は不明なので、ここでは、"合理的な仮定"として、粘性流領域の熱伝達率(<math><mi>B</mi></math>)が理論値(式(6)の計算値)<math><msub><mi>α</mi><mi>v</mi></msub></math>に近いとしてフィッティングし、<math><mi>A</mi></math>、<math><msub><mi>P</mi><mn>0</mn></msub></math>を求める。</li>
+                            <li>実際には、接触抵抗(つまり<math><msub><mi>R</mi><mi>w</mi></msub></math>)を実測値近くで微調し、入力パワー<math><msub><mi>P</mi><mi>w</mi></msub></math>を変えてフィッティングを行い、<math><mi>B</mi></math>の値を理論値(式(6)の<math><msub><mi>α</mi><mi>v</mi></msub></math>)に近づけ、その時の<math><mi>A</mi></math>、<math><msub><mi>p</mi><mn>0</mn></msub></math>を記録する。</li>
+                            <li>この仮定を"合理的"と考える理由の一つは、以下のように、気体分子運動論の熱伝達率を基にした計算から導かれることである。</li>
+                        </ul>
                     </div>
+                </section>
+                <section class="parag">
+                    <h2>粘性流領域の熱伝達率を理論値の近くに合わせる一つの理由</h2>
+                    <ul>
+                        <li>内筒半径<math><msub><mi>r</mi><mn>1</mn></msub></math>、外筒半径<math><msub><mi>r</mi><mn>2</mn></msub></math>の同軸円筒系において、内表面での粘性流領域における熱伝達率<math><msub><mi>α</mi><mn>v</mn></msub></math>は、
+                        <div style="margin: 10px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem;">
+                            <math display="inline" style="font-size: 1rem;">
+                                <msub><mi>α</mi><mn>v</mn></msub><mo>=</mo><mfrac  displaystyle="true"><mrow><mn>2</mn><mi>π</mi><mi>L</mi><msub><mi>Λ</mi><mi>v</mi></msub></mrow><mrow><mi>ln</mi><mo>(</mo><msub><mi>r</mi><mn>2</mn></msub><mo>/</mo><msub><mi>r</mi><mn>1</mn></msub><mo>)</mo></mrow></mfrac><mo>,</mo><mspace width="2em"/>
+                                <msub><mi>Λ</mi><mi>v</mi></msub><mo>=</mo><mfrac  displaystyle="true"><mn>1</mn><mn>12</mn></mfrac><mfrac  displaystyle="true"><mrow><mn>9</mn><mi>&gamma;</mi><mo>&minus;</mo><mn>5</mn></mrow><mrow><mi>&gamma;</mi><mo>&minus;</mo><mn>1</mn></mrow></mfrac><mi>n</mi><msub><mi>k</mi><mi>B</mi></msub><mi>&lambda;</mi>
+                                <msqrt><mfrac  displaystyle="true"><mrow><mn>8</mn><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></mrow><mrow><mi>&pi;</mi><mi>m</mi></mrow></mfrac></msqrt>
+                            </math>
+                        </div>
+                        ここで、<math><mi>L</mi></math>：内筒の長さ、<math><msub><mi>Λ</mi><mi>v</mi></msub></math>：粘性流の熱伝導率であり、<math><mi>&gamma;</mi></math>：比熱比、<math><mi>n</mi></math>：気体の密度、<math><msub><mi>k</mi><mi>B</mi></msub></math>：ボルツマン定数、<math><mi>λ</mi></math>：平均自由行程、<math><mi>T</mi></math>：温度、<math><mi>m</mi></math>：気体分子の質量である。</li>
+                        <li>一方、分子流領域での熱伝達率<math><msub><mi>α</mi><mn>m</mn></msub></math>は、
+                        <div style="margin: 10px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem;">
+                            <math display="inline" style="font-size: 1rem;">
+                                <msub><mi>α</mi><mn>m</mn></msub><mo>=</mo><mn>2</mn><mi>π</mi><msub><mi>r</mi><mn>1</mn></msub><mi>L</mi><msub><mi>a</mi><mn>1</mn></msub><mi>p</mi><mfrac  displaystyle="true"><mrow><mi>&gamma;</mi><mo>&plus;</mo><mn>1</mn></mrow><mrow><mo>2(</mo><mi>&gamma;</mi><mo>&minus;</mo><mn>1</mn><mo>)</mo></mrow></mfrac>
+                                <msqrt><mfrac  displaystyle="true"><mrow><msub><mi>k</mi><mi>B</mi></msub></mrow><mrow><mn>2</mn><mi>π</mi><mi>m</mi><msub><mi>T</mi><mrow><mi>a</mi><mi>v</mi></mrow></msub></mrow></mfrac></msqrt>
+                            </math>
+                        </div>
+                        ここで、<math><msub><mi>a</mi><mn>1</mn></msub></math>：熱適応係数、<math><msub><mi>T</mi><mrow><mi>a</mi><mi>v</mi></math>：平均温度である。
+                        </li>
+                        <li>今、モデル式(8)において、<math><msub><mi>p</mi><mn>0</mn></msub></math>は、<math><msub><mi>α</mi><mn>v</mn></msub><mo>=</mo><msub><mi>α</mi><mn>m</mn></msub></math></math>となる圧力である。この時、<math><mi>T</mi><mi>~</mi><msub><mi>T</mi><mrow><mi>a</mi><mi>v</mi></mrow></msub></math>として、<math><mi>p</mi><mo>=</mo><mi>n</mi><msub><mi>k</mi><mi>B</mi></msub><mi>T</mi></math>を使い、平均自由行程<math><mi>λ</mi></math>を求めると、
+                        <div style="margin: 10px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem;">
+                            <math display="inline" style="font-size: 1rem;">
+                                <mi>λ</mi><mo>=</mo><mfrac displaystyle="true"><mn>3</mn><mn>2</mn></mfrac><mfrac displaystyle="true"><mrow><mi>&gamma;</mi><mo>&plus;</mo><mn>1</mn></mrow><mrow><mn>9</mn><mi>&gamma;</mi><mo>&minus;</mo><mn>5</mn></mrow></mfrac><msub><mi>a</mi><mn>1</mn></msub><msub><mi>r</mi><mn>1</mn></msub><mi>ln</mi><mo>(</mo><msub><mi>r</mi><mn>2</mn></msub><mo>/</mo><msub><mi>r</mi><mn>1</mn></msub><mo>)</mo>
+                            </math>
+                        </div>
+                        となる。<math><msub><mi>a</mi><mn>1</mn></msub><mo>=</mo><mn>0.8</mn></math>、<math><mi>&gamma;</mi><mo>=</mo><mn>1.4</mn></math>(水素、窒素など)とすると、
+                        <div style="margin: 10px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem;">
+                            <math display="inline" style="font-size: 1rem;">
+                                <mi>λ</mi><mo>~</mo><mn>0.38</mn><msub><mi>r</mi><mn>1</mn></msub><mi>ln</mi><mo>(</mo><msub><mi>r</mi><mn>2</mn></msub><mo>/</mo><msub><mi>r</mi><mn>1</mn></msub><mo>)</mo>
+                            </math>
+                        </div>
+                        である。
+                        <li>例えば、<math><msub><mi>r</mi><mn>2</mn></msub><mo>/</mo><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mn>1000</mn></math> (<math><msub><mi>r</mi><mn>1</mn></msub><mo>=</mo><mn>20</mn><mspace width="0.2em"/><mi mathvariant="normal">&mu;m</mi></math>、<math><msub><mi>r</mi><mn>2</mn></msub><mo>=</mo><mn>20</mn><mo>mm</mo></math>とか)では、
+                        <div style="margin: 10px; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem;">
+                            <math display="inline" style="font-size: 1rem;">
+                                <mi>λ</mi><mo>~</mo><mn>2.6</mn><msub><mi>r</mi><mn>1</mn></msub>
+                            </math>
+                        </div>
+                        となり、平均自由行程<math><mi>λ</mi></math>は直径<math><mn>2</mn><msub><mi>r</mi><mn>1</mn></msub></math>とほぼ等しくなる。</li>
+                        <li>この2つの熱伝達率が等しくなるということは、物理的には「内筒のすぐまわりの一番熱抵抗が高いエリア」のガスの状態が、粘性流から分子流へと切り替わる瞬間を計算していることになる。同軸円筒の熱伝導の式(対数関数)自体が「内筒付近で熱伝達が大きく支配される」という物理現象を表現している．そのため、「平均自由行程～内筒直径」という結果が導き出されると考えられる。</li>
+                    </ul>
                 </section>
                 <section class="parag">
                     <h2>フィッティング時の注意とコツ</h2>
@@ -851,7 +897,7 @@
                         <li>フィッティングの決定係数RRは通常0.99程度となる。</li>
                         <li>フィッティング時に、マクロを使って<i>α</i>が変わる圧力範囲の値に重みをつけると、最大勾配近くのフィッティングがよくなる。</li>
                         <li>最大勾配の直線がその近くの測定値と合うようにソルバーの初期値や制限値(上限、下限)などを調整する。</li>
-                        <li>上述のように、αの値は接触抵抗<math><msub><mi>R</mi><mi>c</mi></msub></math>の値(すなわち、初期の温度<math><msub><mi>T</mi><mi>R</mi></msub></math>)に敏感である。<math><msub><mi>R</mi><mi>c</mi></msub></math>の概略値としてまずは測定した推定値を入れ、<math><mi>B</mi></math>が、粘性流熱伝達率<math><msub><mi>α</mi><mi>v</mi></msub></math> (W/K)の計算値(式(6))に近くなるように(目安は80～120%)、<math><msub><mi>R</mi><mi>c</mi></msub></math>を微調整する。(ソルバーでフィッティングするために<maath><mi>A</mi></maath><math><mi>α</mi></math>の値を大きくしていることに注意)</li>
+                        <li>上述のように、αの値は接触抵抗<math><msub><mi>R</mi><mi>c</mi></msub></math>の値(すなわち、初期の温度<math><msub><mi>T</mi><mi>R</mi></msub></math>)に敏感である。<math><msub><mi>R</mi><mi>c</mi></msub></math>の概略値としてまずは測定した推定値を入れ、<math><mi>B</mi></math>が、粘性流熱伝達率<math><msub><mi>α</mi><mi>v</mi></msub></math> (W/K)の計算値(式(6))に近くなるように(目安は80～120%)、<math><msub><mi>R</mi><mi>c</mi></msub></math>を微調整する。(ソルバーでフィッティングするために<math><msub><mi>α</mi><mi>v</mi></msub></math>の値を大きくしていることに注意)</li>
                     </ul>
                 </section>
             </div>
@@ -1045,6 +1091,7 @@
                 <ul>
                     <li>2026/6/21 ver.1</li>
                     <li>2026/9/20 ver.2</li>
+                    <li>2026/12/6 ver.3</li>
                 </ul>
             </div>
             <hr>
